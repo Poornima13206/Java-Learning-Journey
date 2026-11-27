@@ -25,5 +25,15 @@ public class arrayBasic {
       index++;
       
     }
+
+    // array can be any data type even string
+
+    // String[] strArr = new String[4];   //output 4 
+    // strArr[0] = "my string";           //even tho we have only one declared the sixe of the arrat is 4 
+    // System.out.println(strArr.length);
+
+    // String[] newStrArr = {"first", "second", "third"}; 
+    // System.out.println(newStrArr.length);                 // output 3
+    
   }
 }
